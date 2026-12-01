@@ -152,6 +152,14 @@
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_sa_assessment">SA Assessment</span>
                         </button>
 
+                        <!-- 9. Pemadanan -->
+                        <button onclick="switchTab('pemadanan')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 hover:bg-orange-50 dark:hover:bg-orange-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-orange-400 to-orange-600 text-white flex items-center justify-center shadow-md mb-2 group-hover:scale-105 transition">
+                                <i class="fa-solid fa-link text-lg md:text-xl"></i>
+                            </div>
+                            <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_pemadanan">Pemadanan</span>
+                        </button>
+
                     </div>
                 </div>
             </div>
@@ -446,6 +454,32 @@
                 </div>
             </div>
 
+            <!-- TAB 10: PEMADANAN -->
+            <div id="tab-pemadanan" class="tab-content space-y-6 hidden">
+                <div class="max-w-xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="p-3 bg-orange-50 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400 rounded-xl">
+                            <i class="fa-solid fa-link text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-base" data-i18n="card_pemadanan_title">Data Pemadanan</h3>
+                            <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="card_pemadanan_sub">Data Matching & Verification Spreadsheet</p>
+                        </div>
+                    </div>
+
+                    <div class="text-xs space-y-2 text-slate-600 dark:text-slate-300 leading-relaxed bg-slate-50 dark:bg-slate-900/50 p-4 rounded-xl border border-slate-100 dark:border-slate-700/50">
+                        <p data-i18n="pemadanan_desc">
+                            Akses dokumen spreadsheet resmi untuk pengecekan, sinkronisasi, dan pemadanan data operasional serta kepegawaian.
+                        </p>
+                    </div>
+
+                    <a href="https://mapcoid-my.sharepoint.com/:x:/g/personal/novi_riyanto_map_co_id/IQBcAJVachwzSry8CfM1QbRfAaPzacAU5zwBiU4fzTXimQw" target="_blank" class="w-full py-3 px-4 bg-orange-600 hover:bg-orange-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                        <span data-i18n="btn_submit_pemadanan">Buka Spreadsheet Pemadanan</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
         </main>
 
         <!-- Footer -->
@@ -538,6 +572,7 @@
                 nav_streamz: "Akun StreamzAI",
                 nav_ops_hub: "Aktivitas OPS EMS PNR",
                 nav_sa_assessment: "SA Assessment",
+                nav_pemadanan: "Pemadanan",
                 lang_label: "Bahasa",
                 header_welcome: "Selamat Datang di Portal Pelatihan",
                 header_subtitle: "Sistem pelaporan operasional & retail harian",
@@ -616,7 +651,13 @@
                 card_sa_title: "SA Assessment Portal",
                 card_sa_sub: "Sales Associate Assessment System",
                 sa_desc: "Akses portal SA Assessment untuk evaluasi, pengujian kompetensi, serta pelaporan penilaian Sales Associate secara berkala.",
-                btn_submit_sa: "Buka Portal SA Assessment"
+                btn_submit_sa: "Buka Portal SA Assessment",
+
+                // Pemadanan
+                card_pemadanan_title: "Data Pemadanan",
+                card_pemadanan_sub: "Data Matching & Verification Spreadsheet",
+                pemadanan_desc: "Akses dokumen spreadsheet resmi untuk pengecekan, sinkronisasi, dan pemadanan data operasional serta kepegawaian.",
+                btn_submit_pemadanan: "Buka Spreadsheet Pemadanan"
             },
             en: {
                 portal_title: "Retail Portal",
@@ -630,6 +671,7 @@
                 nav_streamz: "StreamzAI Account",
                 nav_ops_hub: "EMS PNR OPS Activity",
                 nav_sa_assessment: "SA Assessment",
+                nav_pemadanan: "Data Matching",
                 lang_label: "Language",
                 header_welcome: "Welcome to Training Portal",
                 header_subtitle: "Operational & daily retail reporting system",
@@ -708,7 +750,13 @@
                 card_sa_title: "SA Assessment Portal",
                 card_sa_sub: "Sales Associate Assessment System",
                 sa_desc: "Access the SA Assessment portal for evaluations, competency testing, and periodic Sales Associate performance reporting.",
-                btn_submit_sa: "Open SA Assessment Portal"
+                btn_submit_sa: "Open SA Assessment Portal",
+
+                // Pemadanan
+                card_pemadanan_title: "Data Matching",
+                card_pemadanan_sub: "Data Matching & Verification Spreadsheet",
+                pemadanan_desc: "Access the official spreadsheet document for checking, synchronizing, and matching operational and personnel data.",
+                btn_submit_pemadanan: "Open Data Matching Spreadsheet"
             }
         };
 
