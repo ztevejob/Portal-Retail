@@ -43,8 +43,8 @@
                     <i class="fa-solid fa-store text-base"></i>
                 </div>
                 <div>
-                    <h2 class="font-bold text-sm md:text-base" id="header-title" data-i18n="portal_title">Retail Training Portal</h2>
-                    <p class="text-[10px] text-slate-500 dark:text-slate-400" id="header-subtitle">Training Department</p>
+                    <h2 class="font-bold text-sm md:text-base" id="header-title" data-i18n="portal_title">Retail Portal</h2>
+                    <p class="text-[10px] text-slate-500 dark:text-slate-400" id="header-subtitle" data-i18n="header_subtitle">Sistem pelaporan operasional & retail harian</p>
                 </div>
             </div>
 
@@ -63,7 +63,7 @@
         <!-- Dynamic Body Container -->
         <main class="p-4 md:p-8 space-y-6 flex-grow overflow-y-auto">
 
-            <!-- TAB 1: LANDING & MENU UTAMA (TAMPILAN GRID ICON APLIKASI DI HP & DESKTOP) -->
+            <!-- TAB 1: LANDING & MENU UTAMA -->
             <div id="tab-landing" class="tab-content space-y-6">
                 <!-- Banner Motivasi Harian -->
                 <div class="bg-gradient-to-r from-brand-600 to-emerald-700 rounded-3xl p-6 text-white shadow-lg relative overflow-hidden flex flex-col justify-between">
@@ -82,11 +82,11 @@
                     </div>
                 </div>
 
-                <!-- App Grid Launcher Menu (Tampilan Ikon Aplikasi) -->
+                <!-- App Grid Launcher Menu -->
                 <div class="space-y-3">
                     <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 px-1" data-i18n="menu_header">Menu Aplikasi & Portal</h3>
                     <div class="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-4">
-                        
+
                         <!-- 1. Open Studio -->
                         <button onclick="switchTab('open-studio')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-blue-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center">
                             <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-blue-400 to-blue-600 text-white flex items-center justify-center shadow-md mb-2 group-hover:scale-105 transition">
@@ -95,12 +95,12 @@
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_open_studio">Open Studio</span>
                         </button>
 
-                        <!-- 2. Ecosystem Mastery -->
+                        <!-- 2. Ecosystem Mastery (EMS) -->
                         <button onclick="switchTab('ems')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 hover:bg-emerald-50 dark:hover:bg-emerald-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center">
                             <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-emerald-400 to-brand-600 text-white flex items-center justify-center shadow-md mb-2 group-hover:scale-105 transition">
                                 <i class="fa-solid fa-bolt text-lg md:text-xl"></i>
                             </div>
-                            <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_ems">Ecosystem Mastery</span>
+                            <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_ems">Ecosystem Mastery (EMS)</span>
                         </button>
 
                         <!-- 3. LOB Champion -->
@@ -111,7 +111,7 @@
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_lob">LOB Champion</span>
                         </button>
 
-                        <!-- 4. Demo Unit Audit (Setiap Jumat) -->
+                        <!-- 4. Demo Unit Audit -->
                         <button onclick="switchTab('demounit')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center relative">
                             <span class="absolute top-2 right-2 bg-indigo-100 dark:bg-indigo-900/60 text-indigo-600 dark:text-indigo-300 text-[9px] font-bold px-1.5 py-0.5 rounded-md" data-i18n="badge_friday">Jumat</span>
                             <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-indigo-400 to-indigo-600 text-white flex items-center justify-center shadow-md mb-2 group-hover:scale-105 transition">
@@ -197,33 +197,98 @@
 
             <!-- TAB 3: ECOSYSTEM MASTERY (EMS) -->
             <div id="tab-ems" class="tab-content space-y-6 hidden">
-                <div class="max-w-xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-4">
+                <div class="max-w-2xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-5">
                     <div class="flex items-center space-x-3">
                         <div class="p-3 bg-brand-50 dark:bg-brand-900/30 text-brand-600 dark:text-brand-400 rounded-xl">
                             <i class="fa-solid fa-bolt text-xl"></i>
                         </div>
                         <div>
                             <h3 class="font-bold text-base" data-i18n="card_ems_title">Ecosystem Mastery (EMS)</h3>
-                            <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="card_ems_sub">Daily 5-Minute Training Program</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="card_ems_sub">Daily 5-Minute Structured Training Program</p>
                         </div>
                     </div>
 
-                    <div class="text-xs space-y-3 text-slate-600 dark:text-slate-300 leading-relaxed bg-slate-50 dark:bg-slate-900/50 p-4 rounded-xl border border-slate-100 dark:border-slate-700/50">
-                        <p data-i18n="ems_desc">
-                            Ecosystem Mastery Session (EMS) adalah program pelatihan singkat 5 menit harian yang dilaksanakan setiap hari tepat setelah briefing pagi dan siang. Program ini bertujuan meningkatkan kepercayaan diri saat demo produk dan mengasah kemampuan probing (analisis kebutuhan pelanggan).
-                        </p>
+                    <a href="https://ztevejob.github.io/ems/" target="_blank" class="w-full py-3 px-4 bg-brand-600 hover:bg-brand-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                        <span data-i18n="btn_submit_ems">Buka Portal EMS</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+
+                    <div class="text-xs space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed bg-slate-50 dark:bg-slate-900/50 p-4 rounded-xl border border-slate-100 dark:border-slate-700/50">
                         <div>
-                            <p class="font-semibold text-slate-700 dark:text-slate-200 mb-1" data-i18n="ems_focus_title">Fokus Materi Utama (Pilih salah satu):</p>
-                            <ul class="list-disc pl-4 space-y-1 text-slate-500 dark:text-slate-400">
-                                <li><strong class="text-slate-700 dark:text-slate-200" data-i18n="ems_mat_1">Product Demo:</strong> Mempraktikkan fitur unggulan Mac & Apple Watch.</li>
-                                <li><strong class="text-slate-700 dark:text-slate-200" data-i18n="ems_mat_2">Accessories Tips:</strong> Menggali & menjelaskan manfaat seluruh aksesori yang tersedia di toko.</li>
-                                <li><strong class="text-slate-700 dark:text-slate-200" data-i18n="ems_mat_3">Questions Exercise:</strong> Melatih staf membuat minimal 3 pertanyaan probing yang efektif.</li>
+                            <p class="font-bold text-slate-800 dark:text-slate-100 mb-1" data-i18n="ems_goal_title">Tujuan Program</p>
+                            <p data-i18n="ems_goal_desc">
+                                Meningkatkan kepercayaan diri, penguasaan produk, dan keterampilan komunikasi staf dalam berinteraksi dengan pelanggan melalui latihan rutin yang terstruktur.
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-200 dark:border-slate-700/60 space-y-1.5">
+                            <p class="font-bold text-slate-800 dark:text-slate-100" data-i18n="ems_sec1_title">1. Waktu & Durasi Pelaksanaan</p>
+                            <ul class="list-disc pl-4 space-y-1 text-slate-600 dark:text-slate-300">
+                                <li data-i18n="ems_sec1_1"><strong>Jadwal:</strong> Dilaksanakan setiap hari pada saat briefing pagi dan briefing siang.</li>
+                                <li data-i18n="ems_sec1_2"><strong>Ketentuan Perangkapan Sesi:</strong> Apabila jumlah peserta/staf pada briefing pagi kurang, giliran dapat dirangkap pada sesi briefing siang sekaligus untuk maksimal 2 orang.</li>
+                                <li data-i18n="ems_sec1_3"><strong>Durasi:</strong> Maksimal 5 menit aktivitas per sesi.</li>
                             </ul>
                         </div>
+
+                        <div class="pt-3 border-t border-slate-200 dark:border-slate-700/60 space-y-1.5">
+                            <p class="font-bold text-slate-800 dark:text-slate-100" data-i18n="ems_sec2_title">2. Pilihan Materi & Fokus Sesi</p>
+                            <p data-i18n="ems_sec2_intro">Setiap sesi, staf wajib memilih salah satu dari dua fokus berikut (dengan topik/fitur yang berbeda setiap harinya):</p>
+                            <ul class="list-disc pl-4 space-y-1 text-slate-600 dark:text-slate-300">
+                                <li data-i18n="ems_sec2_a"><strong>Opsi A — Demo Produk (Mac, Apple Watch, & Aksesoris):</strong> Melatih kelancaran dan kepercayaan diri saat mendemonstrasikan ekosistem perangkat secara langsung.</li>
+                                <li data-i18n="ems_sec2_b"><strong>Opsi B — Questions Exercise (Probing):</strong> Melatih kemampuan menggali kebutuhan pelanggan dengan menyusun minimal 3 pertanyaan efektif.</li>
+                            </ul>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-200 dark:border-slate-700/60 space-y-1.5">
+                            <p class="font-bold text-slate-800 dark:text-slate-100" data-i18n="ems_sec3_title">3. Ketentuan Persiapan & Pelaksanaan</p>
+                            <ul class="list-disc pl-4 space-y-1 text-slate-600 dark:text-slate-300">
+                                <li data-i18n="ems_sec3_1"><strong>Relevansi Materi:</strong> Fitur yang dibawakan tidak harus fitur terbaru, namun wajib relevan dengan kebutuhan pelanggan di tahun 2026.</li>
+                                <li data-i18n="ems_sec3_2"><strong>Riset Mandiri:</strong> Staf wajib melakukan riset fitur dan menyiapkan draf pertanyaan efektif sebelum dibawakan. Minim persiapan akan memengaruhi penilaian.</li>
+                                <li data-i18n="ems_sec3_3"><strong>Alat Bantu (Cue Card):</strong> Staf diperbolehkan membawa catatan kecil di kertas berisi poin-poin panduan agar penyampaian tetap terarah.</li>
+                            </ul>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-200 dark:border-slate-700/60 space-y-2">
+                            <p class="font-bold text-slate-800 dark:text-slate-100" data-i18n="ems_sec4_title">4. Standar Penyampaian & Penilaian</p>
+                            <p data-i18n="ems_sec4_intro">Penyampaian materi wajib mengalir secara natural (tidak kaku/menghafal teks) dengan menggabungkan fungsi dan manfaat secara jelas sesuai pola berikut:</p>
+                            <ol class="list-decimal pl-4 space-y-2 text-slate-600 dark:text-slate-300">
+                                <li>
+                                    <span data-i18n="ems_sec4_step1"><strong>Penjelasan Fungsi (Show & Tell):</strong> Menunjukkan cara kerja dan kemudahan fitur secara langsung sambil mengoperasikan unit agar staf terbiasa menjelaskan kegunaan praktis produk di depan pelanggan.</span>
+                                    <ul class="list-disc pl-4 mt-1 space-y-1 text-[11px] text-slate-500 dark:text-slate-400 italic">
+                                        <li data-i18n="ems_ex_handoff">Contoh (Handoff): "Coba Bapak lihat, saya cukup copy tulisan dari iPhone ini, lalu tinggal saya paste langsung ke MacBook tanpa kabel. Sesimpel itu memindahkan datanya."</li>
+                                        <li data-i18n="ems_ex_ecg">Contoh (ECG): "Hanya dengan menempelkan jari di tombol Digital Crown seperti ini selama 30 detik, alat ini langsung membaca irama jantung kita secara akurat."</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <span data-i18n="ems_sec4_step2"><strong>Penyampaian Manfaat + Alasan (Feel – Because):</strong> Menghubungkan manfaat nyata yang dirasakan pelanggan dengan alasan teknis di balik fitur tersebut ("Anda akan merasa [Manfaat], karena [Alasan Teknis]").</span>
+                                    <ul class="list-disc pl-4 mt-1 space-y-1 text-[11px] text-slate-500 dark:text-slate-400 italic">
+                                        <li data-i18n="ems_ex_feel">Contoh: "Jadi Anda akan merasa jauh lebih bebas bekerja di mana saja tanpa pusing mencari colokan, karena efisiensi chip Apple Silicon terbaru yang sangat hemat daya."</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                            <p class="pt-1 text-slate-600 dark:text-slate-300" data-i18n="ems_sec4_eval">
+                                Penilaian difokuskan pada tingkat kesiapan/persiapan, kelancaran alur penyampaian, ketepatan menjelaskan fungsi fitur, serta kejelasan menghubungkannya dengan manfaat yang dirasakan pelanggan.
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-200 dark:border-slate-700/60 space-y-1.5">
+                            <p class="font-bold text-slate-800 dark:text-slate-100" data-i18n="ems_sec5_title">5. Administrasi & Pelaporan Harian</p>
+                            <ul class="list-disc pl-4 space-y-1 text-slate-600 dark:text-slate-300">
+                                <li data-i18n="ems_sec5_1"><strong>Kewajiban Input:</strong> Store Trainer (ST) wajib menginput hasil penilaian setiap kali sesi selesai dilaksanakan pada hari yang sama.</li>
+                                <li data-i18n="ems_sec5_2"><strong>Ketentuan Backup:</strong> Apabila Store Trainer sedang libur (off) atau belum ada Store Trainer di toko, tanggung jawab penginputan nilai wajib dialihkan kepada Supervisor (SPV) atau Kasir agar data tetap masuk setiap hari tanpa terputus.</li>
+                            </ul>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-200 dark:border-slate-700/60 space-y-1">
+                            <p class="font-bold text-slate-800 dark:text-slate-100" data-i18n="ems_sec6_title">6. Evaluasi Kinerja</p>
+                            <p data-i18n="ems_sec6_desc">
+                                Seluruh data penilaian yang masuk akan direkapitulasi dan diserahkan secara berkala kepada Area Manager (AM) sebagai salah satu acuan utama dalam Evaluasi Kinerja Karyawan.
+                            </p>
+                        </div>
                     </div>
 
-                    <a href="https://forms.gle/c3ye8Xt41YVQ32cTA" target="_blank" class="w-full py-3 px-4 bg-brand-600 hover:bg-brand-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
-                        <span data-i18n="btn_submit_ems">Link Report National EMS</span>
+                    <a href="https://ztevejob.github.io/ems/" target="_blank" class="w-full py-3 px-4 bg-brand-600 hover:bg-brand-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                        <span data-i18n="btn_submit_ems">Buka Portal EMS</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
                 </div>
@@ -279,7 +344,7 @@
                         </p>
                         <div class="pt-2 border-t border-slate-200 dark:border-slate-700/50 text-[11px] text-indigo-600 dark:text-indigo-400 font-medium flex items-center">
                             <i class="fa-solid fa-calendar-check mr-1.5"></i>
-                            <span data-i18n="demounit_note">Jadwal Submit: Wajib dilaporkan setiap hari Jumat sebelum tutup operasional toko.</span>
+                            <span data-i18n="demounit_note">Jadwal Submit: Wajib dilaporkan setiap hari Jumat Max jam 15.00.</span>
                         </div>
                     </div>
 
@@ -564,7 +629,7 @@
                 portal_title: "Retail Portal",
                 menu_header: "Menu Aplikasi & Portal",
                 nav_open_studio: "Open Studio",
-                nav_ems: "Ecosystem Mastery",
+                nav_ems: "Ecosystem Mastery (EMS)",
                 nav_lob: "LOB Champion",
                 nav_demounit: "Demo Unit Audit",
                 badge_friday: "Jumat",
@@ -578,7 +643,7 @@
                 header_subtitle: "Sistem pelaporan operasional & retail harian",
                 motiv_badge: "💡 Motivasi Harian",
                 motiv_footer: "Semangat!",
-                
+
                 // Open Studio
                 card_os_title: "Open Studio Report",
                 card_os_sub: "Presenter & Participant Daily Submission Schedule",
@@ -590,13 +655,35 @@
 
                 // EMS
                 card_ems_title: "Ecosystem Mastery (EMS)",
-                card_ems_sub: "Daily 5-Minute Training Program",
-                ems_desc: "Ecosystem Mastery Session (EMS) adalah program pelatihan singkat 5 menit harian yang dilaksanakan setiap hari tepat setelah briefing pagi dan siang. Program ini bertujuan meningkatkan kepercayaan diri saat demo produk dan mengasah kemampuan probing (analisis kebutuhan pelanggan).",
-                ems_focus_title: "Fokus 2 Materi Utama (Pilih salah satu):",
-                ems_mat_1: "Product Demo:",
-                ems_mat_2: "Accessories Tips:",
-                ems_mat_3: "Questions Exercise:",
-                btn_submit_ems: "Link Report National EMS",
+                card_ems_sub: "Daily 5-Minute Structured Training Program",
+                ems_goal_title: "Tujuan Program",
+                ems_goal_desc: "Meningkatkan kepercayaan diri, penguasaan produk, dan keterampilan komunikasi staf dalam berinteraksi dengan pelanggan melalui latihan rutin yang terstruktur.",
+                ems_sec1_title: "1. Waktu & Durasi Pelaksanaan",
+                ems_sec1_1: "Jadwal: Dilaksanakan setiap hari pada saat briefing pagi dan briefing siang.",
+                ems_sec1_2: "Ketentuan Perangkapan Sesi: Apabila jumlah peserta/staf pada briefing pagi kurang, giliran dapat dirangkap pada sesi briefing siang sekaligus untuk maksimal 2 orang.",
+                ems_sec1_3: "Durasi: Maksimal 5 menit aktivitas per sesi.",
+                ems_sec2_title: "2. Pilihan Materi & Fokus Sesi",
+                ems_sec2_intro: "Setiap sesi, staf wajib memilih salah satu dari dua fokus berikut (dengan topik/fitur yang berbeda setiap harinya):",
+                ems_sec2_a: "Opsi A — Demo Produk (Mac, Apple Watch, & Aksesoris): Melatih kelancaran dan kepercayaan diri saat mendemonstrasikan ekosistem perangkat secara langsung.",
+                ems_sec2_b: "Opsi B — Questions Exercise (Probing): Melatih kemampuan menggali kebutuhan pelanggan dengan menyusun minimal 3 pertanyaan efektif.",
+                ems_sec3_title: "3. Ketentuan Persiapan & Pelaksanaan",
+                ems_sec3_1: "Relevansi Materi: Fitur yang dibawakan tidak harus fitur terbaru, namun wajib relevan dengan kebutuhan pelanggan di tahun 2026.",
+                ems_sec3_2: "Riset Mandiri: Staf wajib melakukan riset fitur dan menyiapkan draf pertanyaan efektif sebelum dibawakan. Minim persiapan akan memengaruhi penilaian.",
+                ems_sec3_3: "Alat Bantu (Cue Card): Staf diperbolehkan membawa catatan kecil di kertas berisi poin-poin panduan agar penyampaian tetap terarah.",
+                ems_sec4_title: "4. Standar Penyampaian & Penilaian",
+                ems_sec4_intro: "Penyampaian materi wajib mengalir secara natural (tidak kaku/menghafal teks) dengan menggabungkan fungsi dan manfaat secara jelas sesuai pola berikut:",
+                ems_sec4_step1: "Penjelasan Fungsi (Show & Tell): Menunjukkan cara kerja dan kemudahan fitur secara langsung sambil mengoperasikan unit agar staf terbiasa menjelaskan kegunaan praktis produk di depan pelanggan.",
+                ems_ex_handoff: 'Contoh (Handoff): "Coba Bapak lihat, saya cukup copy tulisan dari iPhone ini, lalu tinggal saya paste langsung ke MacBook tanpa kabel. Sesimpel itu memindahkan datanya."',
+                ems_ex_ecg: 'Contoh (ECG): "Hanya dengan menempelkan jari di tombol Digital Crown seperti ini selama 30 detik, alat ini langsung membaca irama jantung kita secara akurat."',
+                ems_sec4_step2: 'Penyampaian Manfaat + Alasan (Feel – Because): Menghubungkan manfaat nyata yang dirasakan pelanggan dengan alasan teknis di balik fitur tersebut ("Anda akan merasa [Manfaat], karena [Alasan Teknis]").',
+                ems_ex_feel: 'Contoh: "Jadi Anda akan merasa jauh lebih bebas bekerja di mana saja tanpa pusing mencari colokan, karena efisiensi chip Apple Silicon terbaru yang sangat hemat daya."',
+                ems_sec4_eval: "Penilaian difokuskan pada tingkat kesiapan/persiapan, kelancaran alur penyampaian, ketepatan menjelaskan fungsi fitur, serta kejelasan menghubungkannya dengan manfaat yang dirasakan pelanggan.",
+                ems_sec5_title: "5. Administrasi & Pelaporan Harian",
+                ems_sec5_1: "Kewajiban Input: Store Trainer (ST) wajib menginput hasil penilaian setiap kali sesi selesai dilaksanakan pada hari yang sama.",
+                ems_sec5_2: "Ketentuan Backup: Apabila Store Trainer sedang libur (off) atau belum ada Store Trainer di toko, tanggung jawab penginputan nilai wajib dialihkan kepada Supervisor (SPV) atau Kasir agar data tetap masuk setiap hari tanpa terputus.",
+                ems_sec6_title: "6. Evaluasi Kinerja",
+                ems_sec6_desc: "Seluruh data penilaian yang masuk akan direkapitulasi dan diserahkan secara berkala kepada Area Manager (AM) sebagai salah satu acuan utama dalam Evaluasi Kinerja Karyawan.",
+                btn_submit_ems: "Buka Portal EMS",
 
                 // LOB
                 card_lob_title: "LOB Champion Portal",
@@ -663,7 +750,7 @@
                 portal_title: "Retail Portal",
                 menu_header: "App & Portal Menu",
                 nav_open_studio: "Open Studio",
-                nav_ems: "Ecosystem Mastery",
+                nav_ems: "Ecosystem Mastery (EMS)",
                 nav_lob: "LOB Champion",
                 nav_demounit: "Demo Unit Audit",
                 badge_friday: "Friday",
@@ -677,7 +764,7 @@
                 header_subtitle: "Operational & daily retail reporting system",
                 motiv_badge: "💡 Daily Motivation",
                 motiv_footer: "Keep Going!",
-                
+
                 // Open Studio
                 card_os_title: "Open Studio Report",
                 card_os_sub: "Presenter & Participant Daily Submission Schedule",
@@ -689,13 +776,35 @@
 
                 // EMS
                 card_ems_title: "Ecosystem Mastery (EMS)",
-                card_ems_sub: "Daily 5-Minute Training Program",
-                ems_desc: "Ecosystem Mastery Session (EMS) is a short, 5-minute daily training program conducted every day right after the morning and afternoon briefings. This program aims to boost confidence during product demos and sharpen probing skills (customer needs analysis).",
-                ems_focus_title: "Focuses on 2 main materials (choose one):",
-                ems_mat_1: "Product Demo:",
-                ems_mat_2: "Accessories Tips:",
-                ems_mat_3: "Questions Exercise:",
-                btn_submit_ems: "Link Report National EMS",
+                card_ems_sub: "Daily 5-Minute Structured Training Program",
+                ems_goal_title: "Program Objective",
+                ems_goal_desc: "Build staff confidence, product mastery, and customer communication skills through structured daily practice.",
+                ems_sec1_title: "1. Schedule & Duration",
+                ems_sec1_1: "Schedule: Conducted daily during morning and afternoon briefings.",
+                ems_sec1_2: "Session Doubling Rule: If morning briefing attendance is low, turns may be combined into the afternoon briefing for up to 2 staff members at once.",
+                ems_sec1_3: "Duration: Maximum 5 minutes of activity per session.",
+                ems_sec2_title: "2. Topic Options & Session Focus",
+                ems_sec2_intro: "In each session, staff must choose one of two focus areas (with a different topic/feature every day):",
+                ems_sec2_a: "Option A — Product Demo (Mac, Apple Watch, & Accessories): Practice fluency and confidence when demonstrating device ecosystems live.",
+                ems_sec2_b: "Option B — Questions Exercise (Probing): Practice uncovering customer needs by crafting at least 3 effective questions.",
+                ems_sec3_title: "3. Preparation & Execution Rules",
+                ems_sec3_1: "Topic Relevance: Features do not have to be brand-new releases, but must be relevant to customer needs in 2026.",
+                ems_sec3_2: "Self-Research: Staff must research features and prepare effective question drafts beforehand. Minimal preparation will affect scoring.",
+                ems_sec3_3: "Cue Card: Staff may bring small note cards with key prompt points to keep delivery focused.",
+                ems_sec4_title: "4. Delivery & Assessment Standards",
+                ems_sec4_intro: "Delivery must flow naturally (not rigid or memorized word-for-word) while clearly combining function and benefit using this pattern:",
+                ems_sec4_step1: "Function Explanation (Show & Tell): Demonstrate how the feature works and its ease of use live on the unit so staff get used to explaining practical value in front of customers.",
+                ems_ex_handoff: 'Example (Handoff): "Look here, I just copy text from this iPhone and paste it straight onto the MacBook without any cable. Moving data is that simple."',
+                ems_ex_ecg: 'Example (ECG): "Just by holding your finger on the Digital Crown like this for 30 seconds, it reads your heart rhythm accurately."',
+                ems_sec4_step2: 'Benefit + Reason (Feel – Because): Connect real customer benefits with the technical reason behind the feature ("You will feel [Benefit], because [Technical Reason]").',
+                ems_ex_feel: 'Example: "So you will feel much freer working anywhere without worrying about finding a power outlet, because of the power efficiency of the latest Apple Silicon chip."',
+                ems_sec4_eval: "Assessment focuses on preparation level, smooth delivery flow, accurate explanation of feature functions, and clarity in connecting them to customer benefits.",
+                ems_sec5_title: "5. Daily Administration & Reporting",
+                ems_sec5_1: "Input Obligation: Store Trainers (ST) must input session assessment scores on the same day each session is completed.",
+                ems_sec5_2: "Backup Rule: If the Store Trainer is off or there is no Store Trainer at the store, score input responsibility shifts to the Supervisor (SPV) or Cashier so daily data remains uninterrupted.",
+                ems_sec6_title: "6. Performance Evaluation",
+                ems_sec6_desc: "All submitted assessment data will be consolidated and shared periodically with the Area Manager (AM) as one of the key references for Employee Performance Evaluation.",
+                btn_submit_ems: "Open EMS Portal",
 
                 // LOB
                 card_lob_title: "LOB Champion Portal",
@@ -767,10 +876,10 @@
             const start = new Date(now.getFullYear(), 0, 0);
             const diff = (now - start) + ((start.getTimezoneOffset() - now.getTimezoneOffset()) * 60 * 1000);
             const dayOfYear = Math.floor(diff / (1000 * 60 * 60 * 24));
-            
+
             const list = motivations[lang];
             const selected = list[dayOfYear % list.length];
-            
+
             document.getElementById('daily-motivation-quote').textContent = `"${selected.quote}"`;
             document.getElementById('daily-motivation-author').textContent = selected.author;
         }
