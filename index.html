@@ -136,12 +136,12 @@
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_streamz">Akun StreamzAI</span>
                         </button>
 
-                        <!-- 7. Aktivitas OPS EMS PNR -->
-                        <button onclick="switchTab('ops-hub')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 hover:bg-teal-50 dark:hover:bg-teal-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center">
+                        <!-- 7. OPS -->
+                        <button onclick="switchTab('ops')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 hover:bg-teal-50 dark:hover:bg-teal-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center">
                             <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-teal-400 to-teal-600 text-white flex items-center justify-center shadow-md mb-2 group-hover:scale-105 transition">
                                 <i class="fa-solid fa-chart-line text-lg md:text-xl"></i>
                             </div>
-                            <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_ops_hub">Aktivitas OPS EMS PNR</span>
+                            <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_ops">OPS</span>
                         </button>
 
                         <!-- 8. SA Assessment -->
@@ -445,51 +445,61 @@
                 </div>
             </div>
 
-            <!-- TAB 8: AKTIVITAS OPS EMS PNR & ROSTER -->
-            <div id="tab-ops-hub" class="tab-content space-y-6 hidden">
-                <div class="max-w-xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-4">
+            <!-- TAB 8: OPS -->
+            <div id="tab-ops" class="tab-content space-y-6 hidden">
+                <div class="max-w-2xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-5">
                     <div class="flex items-center space-x-3">
                         <div class="p-3 bg-teal-50 dark:bg-teal-900/30 text-teal-600 dark:text-teal-400 rounded-xl">
                             <i class="fa-solid fa-chart-line text-xl"></i>
                         </div>
                         <div>
-                            <h3 class="font-bold text-base" data-i18n="card_ops_hub_title">Akses Aktivitas OPS EMS PNR</h3>
-                            <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="card_ops_hub_sub">Password NIK Required</p>
+                            <h3 class="font-bold text-base" data-i18n="card_ops_title">OPS Portal & Ketentuan</h3>
+                            <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="card_ops_sub">Peran Tim OPS, Jadwal Harian & Aturan Apple Watch</p>
                         </div>
                     </div>
 
-                    <div class="text-xs space-y-2 text-slate-600 dark:text-slate-300 leading-relaxed bg-slate-50 dark:bg-slate-900/50 p-4 rounded-xl border border-slate-100 dark:border-slate-700/50">
-                        <p data-i18n="ops_hub_desc">
-                            Akses portal Activity Performance Hub untuk memantau performa dan aktivitas operasional EMS. Silakan masukkan NIK Anda sebagai password saat melakukan login.
-                        </p>
-                    </div>
-
-                    <a href="https://www.activityperformancehub.my.id" target="_blank" class="w-full py-3 px-4 bg-teal-600 hover:bg-teal-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
-                        <span data-i18n="btn_ops_hub_access">Buka Aktivitas OPS EMS PNR</span>
+                    <a href="https://ztevejob.github.io/ops/" target="_blank" class="w-full py-3 px-4 bg-teal-600 hover:bg-teal-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                        <span data-i18n="btn_ops_access">Buka Portal OPS</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
 
-                    <!-- Roster Bulanan & Kontak Trainer -->
-                    <div class="pt-4 border-t border-slate-200 dark:border-slate-700/60 space-y-3">
-                        <div class="flex items-center space-x-3">
-                            <div class="p-2.5 bg-emerald-50 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 rounded-xl">
-                                <i class="fa-solid fa-calendar-days text-base"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-sm" data-i18n="card_roster_title">Isi Roster Bulanan & Kontak Trainer</h4>
-                                <p class="text-[11px] text-slate-500 dark:text-slate-400" data-i18n="card_roster_sub">Monthly Roster & Trainer WhatsApp Contacts</p>
-                            </div>
+                    <div class="text-xs space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed bg-slate-50 dark:bg-slate-900/50 p-4 rounded-xl border border-slate-100 dark:border-slate-700/50">
+                        <div class="space-y-1.5">
+                            <p class="font-bold text-slate-800 dark:text-slate-100" data-i18n="ops_sec1_title">1. PERAN TIM OPS</p>
+                            <ul class="list-disc pl-4 space-y-1 text-slate-600 dark:text-slate-300">
+                                <li data-i18n="ops_sec1_1"><strong>Semua Staf:</strong> Wajib bisa membawakan semua materi OPS sesuai giliran.</li>
+                                <li data-i18n="ops_sec1_2"><strong>LOB Champion:</strong> Wajib paling menguasai materi di LOB masing-masing serta menjadi rujukan dan pendamping bagi staf lain.</li>
+                            </ul>
                         </div>
 
-                        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed bg-slate-50 dark:bg-slate-900/50 p-3 rounded-xl border border-slate-100 dark:border-slate-700/50" data-i18n="roster_desc">
-                            Gunakan tautan di bawah ini untuk mengisi roster bulanan serta terhubung langsung dengan nomor WhatsApp masing-masing trainer.
-                        </p>
+                        <div class="pt-3 border-t border-slate-200 dark:border-slate-700/60 space-y-1.5">
+                            <p class="font-bold text-slate-800 dark:text-slate-100" data-i18n="ops_sec2_title">2. JADWAL & MATERI HARIAN OPS</p>
+                            <ul class="list-disc pl-4 space-y-1.5 text-slate-600 dark:text-slate-300">
+                                <li>
+                                    <span data-i18n="ops_sec2_weekdays"><strong>Weekdays (Senin–Jumat — 3 Sesi/hari = 15 sesi/minggu):</strong></span>
+                                    <ul class="list-disc pl-4 mt-1 space-y-1 text-slate-600 dark:text-slate-300">
+                                        <li data-i18n="ops_sec2_w1">Jam 1 (13.00): Phone — <em>iPhone Photography</em></li>
+                                        <li data-i18n="ops_sec2_w2">Jam 3 (15.00): iPad — <em>Markup w Apple Pencil</em></li>
+                                        <li data-i18n="ops_sec2_w3">Jam 6 (18.00): Mac — <em>Multitasking</em></li>
+                                    </ul>
+                                </li>
+                                <li data-i18n="ops_sec2_weekend"><strong>Weekend (Sabtu–Minggu — 2 Sesi/hari = 4 sesi/minggu):</strong> Hanya <strong>Jam 1 (13.00)</strong> &amp; <strong>Jam 6 (18.00)</strong> (Jam 3 off).</li>
+                            </ul>
+                        </div>
 
-                        <a href="https://docs.google.com/spreadsheets/d/1d93koBxpwMDtK6tYrDkRyuu30pb8drm54-Xh5Gk1L6U/edit?usp=drivesdk" target="_blank" class="w-full py-3 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
-                            <span data-i18n="btn_submit_roster">Isi Roster Bulanan & Hubungi Trainer</span>
-                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-                        </a>
+                        <div class="pt-3 border-t border-slate-200 dark:border-slate-700/60 space-y-1.5">
+                            <p class="font-bold text-slate-800 dark:text-slate-100" data-i18n="ops_sec3_title">3. ATURAN APPLE WATCH (AW — ACTIVITY RING)</p>
+                            <ul class="list-disc pl-4 space-y-1 text-slate-600 dark:text-slate-300">
+                                <li data-i18n="ops_sec3_1">Jalan <strong>3× seminggu khusus weekdays (Senin–Jumat)</strong>, disisipkan di <strong>Jam 1 (13.00)</strong> atau <strong>Jam 3 (15.00)</strong> (mengganti slot materi hari itu, tidak menambah jumlah sesi).</li>
+                                <li data-i18n="ops_sec3_2"><strong>Tidak di hari yang sama</strong> dan <strong>tidak ada di weekend</strong>.</li>
+                            </ul>
+                        </div>
                     </div>
+
+                    <a href="https://ztevejob.github.io/ops/" target="_blank" class="w-full py-3 px-4 bg-teal-600 hover:bg-teal-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                        <span data-i18n="btn_ops_access">Buka Portal OPS</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
                 </div>
             </div>
 
@@ -635,7 +645,7 @@
                 badge_friday: "Jumat",
                 nav_coach: "Sales Coach Task",
                 nav_streamz: "Akun StreamzAI",
-                nav_ops_hub: "Aktivitas OPS EMS PNR",
+                nav_ops: "OPS",
                 nav_sa_assessment: "SA Assessment",
                 nav_pemadanan: "Pemadanan",
                 lang_label: "Bahasa",
@@ -724,15 +734,22 @@
                 streamz_rule_2: "DM trainer area masing-masing dengan format:",
                 btn_streamz_access: "Akses Data Akun StreamzAI (All Store)",
 
-                // Aktivitas OPS EMS PNR & Roster
-                card_ops_hub_title: "Akses Aktivitas OPS EMS PNR",
-                card_ops_hub_sub: "Password NIK Required",
-                ops_hub_desc: "Akses portal Activity Performance Hub untuk memantau performa dan aktivitas operasional EMS. Silakan masukkan NIK Anda sebagai password saat melakukan login.",
-                btn_ops_hub_access: "Buka Aktivitas OPS EMS PNR",
-                card_roster_title: "Isi Roster Bulanan & Kontak Trainer",
-                card_roster_sub: "Monthly Roster & Trainer WhatsApp Contacts",
-                roster_desc: "Gunakan tautan di bawah ini untuk mengisi roster bulanan serta terhubung langsung dengan nomor WhatsApp masing-masing trainer.",
-                btn_submit_roster: "Isi Roster Bulanan & Hubungi Trainer",
+                // OPS
+                card_ops_title: "OPS Portal & Ketentuan",
+                card_ops_sub: "Peran Tim OPS, Jadwal Harian & Aturan Apple Watch",
+                btn_ops_access: "Buka Portal OPS",
+                ops_sec1_title: "1. PERAN TIM OPS",
+                ops_sec1_1: "Semua Staf: Wajib bisa membawakan semua materi OPS sesuai giliran.",
+                ops_sec1_2: "LOB Champion: Wajib paling menguasai materi di LOB masing-masing serta menjadi rujukan dan pendamping bagi staf lain.",
+                ops_sec2_title: "2. JADWAL & MATERI HARIAN OPS",
+                ops_sec2_weekdays: "Weekdays (Senin–Jumat — 3 Sesi/hari = 15 sesi/minggu):",
+                ops_sec2_w1: "Jam 1 (13.00): Phone — iPhone Photography",
+                ops_sec2_w2: "Jam 3 (15.00): iPad — Markup w Apple Pencil",
+                ops_sec2_w3: "Jam 6 (18.00): Mac — Multitasking",
+                ops_sec2_weekend: "Weekend (Sabtu–Minggu — 2 Sesi/hari = 4 sesi/minggu): Hanya Jam 1 (13.00) & Jam 6 (18.00) (Jam 3 off).",
+                ops_sec3_title: "3. ATURAN APPLE WATCH (AW — ACTIVITY RING)",
+                ops_sec3_1: "Jalan 3× seminggu khusus weekdays (Senin–Jumat), disisipkan di Jam 1 (13.00) atau Jam 3 (15.00) (mengganti slot materi hari itu, tidak menambah jumlah sesi).",
+                ops_sec3_2: "Tidak di hari yang sama dan tidak ada di weekend.",
 
                 // SA Assessment
                 card_sa_title: "SA Assessment Portal",
@@ -756,7 +773,7 @@
                 badge_friday: "Friday",
                 nav_coach: "Sales Coach Task",
                 nav_streamz: "StreamzAI Account",
-                nav_ops_hub: "EMS PNR OPS Activity",
+                nav_ops: "OPS",
                 nav_sa_assessment: "SA Assessment",
                 nav_pemadanan: "Data Matching",
                 lang_label: "Language",
@@ -845,15 +862,22 @@
                 streamz_rule_2: "DM your respective area trainer with the format:",
                 btn_streamz_access: "Access StreamzAI Data (All Store)",
 
-                // Aktivitas OPS EMS PNR & Roster
-                card_ops_hub_title: "EMS PNR OPS Activity Access",
-                card_ops_hub_sub: "Password NIK Required",
-                ops_hub_desc: "Access the Activity Performance Hub portal to monitor performance and operational activities of EMS. Please enter your NIK as your password when logging in.",
-                btn_ops_hub_access: "Open EMS PNR OPS Activity",
-                card_roster_title: "Monthly Roster & Trainer Contacts",
-                card_roster_sub: "Monthly Roster & Trainer WhatsApp Contacts",
-                roster_desc: "Use the link below to fill out the monthly roster and connect directly with your respective trainers via WhatsApp.",
-                btn_submit_roster: "Fill Monthly Roster & Contact Trainer",
+                // OPS
+                card_ops_title: "OPS Portal & Guidelines",
+                card_ops_sub: "OPS Team Roles, Daily Schedule & Apple Watch Rules",
+                btn_ops_access: "Open OPS Portal",
+                ops_sec1_title: "1. OPS TEAM ROLES",
+                ops_sec1_1: "All Staff: Must be able to deliver all OPS topics according to rotation.",
+                ops_sec1_2: "LOB Champion: Must master their respective LOB topic most thoroughly and act as a reference and mentor for other staff.",
+                ops_sec2_title: "2. DAILY OPS SCHEDULE & TOPICS",
+                ops_sec2_weekdays: "Weekdays (Mon–Fri — 3 Sessions/day = 15 sessions/week):",
+                ops_sec2_w1: "Slot 1 (13.00): Phone — iPhone Photography",
+                ops_sec2_w2: "Slot 3 (15.00): iPad — Markup w Apple Pencil",
+                ops_sec2_w3: "Slot 6 (18.00): Mac — Multitasking",
+                ops_sec2_weekend: "Weekend (Sat–Sun — 2 Sessions/day = 4 sessions/week): Slot 1 (13.00) & Slot 6 (18.00) only (Slot 3 off).",
+                ops_sec3_title: "3. APPLE WATCH RULES (AW — ACTIVITY RING)",
+                ops_sec3_1: "Run 3× per week on weekdays only (Mon–Fri), inserted into Slot 1 (13.00) or Slot 3 (15.00) (replacing that day's topic slot, not adding extra sessions).",
+                ops_sec3_2: "Not on the same day and not on weekends.",
 
                 // SA Assessment
                 card_sa_title: "SA Assessment Portal",
