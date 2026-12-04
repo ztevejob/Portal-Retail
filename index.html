@@ -49,10 +49,10 @@
             <div class="flex items-center space-x-3">
                 <!-- Tombol Kembali (Muncul otomatis saat bukan di menu Landing/Utama) -->
                 <button id="back-btn" onclick="switchTab('landing')" class="hidden p-2 rounded-xl bg-burgundy-50 dark:bg-slate-800 hover:bg-burgundy-100 dark:hover:bg-slate-700 text-burgundy-700 dark:text-slate-300 transition" title="Kembali ke Menu Utama">
-                    <i class="fa-solid fa-arrow-left text-sm"></i>
+                    <i class="fa-solid fa-chevron-left text-sm"></i>
                 </button>
                 <div class="bg-gradient-to-br from-burgundy-500 via-burgundy-600 to-burgundy-800 text-white p-2 rounded-xl shadow-md shadow-burgundy-300/50 dark:shadow-none">
-                    <i class="fa-solid fa-store text-base"></i>
+                    <i class="fa-solid fa-layer-group text-base"></i>
                 </div>
                 <div>
                     <h2 class="font-bold text-sm md:text-base text-slate-800 dark:text-slate-100" id="header-title" data-i18n="portal_title">Retail Portal</h2>
@@ -80,7 +80,7 @@
                 <!-- Banner Motivasi Harian -->
                 <div class="bg-gradient-to-r from-burgundy-800 via-burgundy-600 to-rose-500 rounded-3xl p-6 text-white shadow-lg shadow-burgundy-300/50 dark:shadow-none relative overflow-hidden flex flex-col justify-between">
                     <div class="absolute right-0 bottom-0 opacity-15 translate-x-4 translate-y-4">
-                        <i class="fa-solid fa-quote-right text-8xl"></i>
+                        <i class="fa-solid fa-sparkles text-8xl"></i>
                     </div>
                     <div class="relative z-10 mb-4">
                         <span class="bg-white/20 backdrop-blur-sm text-[10px] md:text-xs px-3 py-1 rounded-full font-medium tracking-wide uppercase" data-i18n="motiv_badge">💡 Motivasi Harian</span>
@@ -99,67 +99,67 @@
                     <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 px-1" data-i18n="menu_header">Menu Aplikasi & Portal</h3>
                     <div class="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-4">
 
-                        <!-- 1. Ecosystem Mastery (EMS) -->
-                        <button onclick="switchTab('ems')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-burgundy-50 dark:hover:bg-burgundy-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
-                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-rose-500 via-burgundy-600 to-burgundy-800 text-white flex items-center justify-center shadow-md shadow-burgundy-200/70 dark:shadow-none mb-2 group-hover:scale-105 transition">
-                                <i class="fa-solid fa-bolt text-lg md:text-xl"></i>
+                        <!-- 1. Ecosystem Mastery (EMS) - Emerald -->
+                        <button onclick="switchTab('ems')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-emerald-50 dark:hover:bg-emerald-950/30 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-emerald-400 via-teal-500 to-cyan-600 text-white flex items-center justify-center shadow-md shadow-emerald-200/70 dark:shadow-none mb-2 group-hover:scale-105 group-hover:rotate-3 transition">
+                                <i class="fa-solid fa-cubes text-lg md:text-xl"></i>
                             </div>
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_ems">Ecosystem Mastery (EMS)</span>
                         </button>
 
-                        <!-- 2. LOB Champion -->
-                        <button onclick="switchTab('lob')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-burgundy-50 dark:hover:bg-burgundy-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
-                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-pink-500 via-rose-600 to-burgundy-800 text-white flex items-center justify-center shadow-md shadow-burgundy-200/70 dark:shadow-none mb-2 group-hover:scale-105 transition">
-                                <i class="fa-solid fa-trophy text-lg md:text-xl"></i>
+                        <!-- 2. LOB Champion - Amber/Gold -->
+                        <button onclick="switchTab('lob')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-amber-50 dark:hover:bg-amber-950/30 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-amber-400 via-orange-500 to-red-500 text-white flex items-center justify-center shadow-md shadow-amber-200/70 dark:shadow-none mb-2 group-hover:scale-105 group-hover:-rotate-3 transition">
+                                <i class="fa-solid fa-crown text-lg md:text-xl"></i>
                             </div>
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_lob">LOB Champion</span>
                         </button>
 
-                        <!-- 3. Demo Unit Audit -->
-                        <button onclick="switchTab('demounit')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-burgundy-50 dark:hover:bg-burgundy-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center relative shadow-sm">
-                            <span class="absolute top-2 right-2 bg-burgundy-100 dark:bg-burgundy-900/60 text-burgundy-700 dark:text-burgundy-300 text-[9px] font-bold px-1.5 py-0.5 rounded-md border border-burgundy-200 dark:border-burgundy-800" data-i18n="badge_friday">Jumat</span>
-                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-fuchsia-600 via-burgundy-600 to-burgundy-900 text-white flex items-center justify-center shadow-md shadow-burgundy-200/70 dark:shadow-none mb-2 group-hover:scale-105 transition">
-                                <i class="fa-solid fa-mobile-screen-button text-lg md:text-xl"></i>
+                        <!-- 3. Demo Unit Audit - Violet/Indigo -->
+                        <button onclick="switchTab('demounit')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-violet-50 dark:hover:bg-violet-950/30 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center relative shadow-sm">
+                            <span class="absolute top-2 right-2 bg-violet-100 dark:bg-violet-900/60 text-violet-700 dark:text-violet-300 text-[9px] font-bold px-1.5 py-0.5 rounded-md border border-violet-200 dark:border-violet-800" data-i18n="badge_friday">Jumat</span>
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-violet-500 via-purple-600 to-indigo-700 text-white flex items-center justify-center shadow-md shadow-violet-200/70 dark:shadow-none mb-2 group-hover:scale-105 group-hover:rotate-3 transition">
+                                <i class="fa-solid fa-tablet-screen-button text-lg md:text-xl"></i>
                             </div>
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_demounit">Demo Unit Audit</span>
                         </button>
 
-                        <!-- 4. Sales Coach Task -->
-                        <button onclick="switchTab('coach')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-burgundy-50 dark:hover:bg-burgundy-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
-                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-rose-400 via-crimson-600 to-burgundy-700 bg-gradient-to-br from-rose-500 to-burgundy-800 text-white flex items-center justify-center shadow-md shadow-burgundy-200/70 dark:shadow-none mb-2 group-hover:scale-105 transition">
-                                <i class="fa-solid fa-file-shield text-lg md:text-xl"></i>
+                        <!-- 4. Sales Coach Task - Blue/Sky -->
+                        <button onclick="switchTab('coach')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-sky-50 dark:hover:bg-sky-950/30 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-sky-400 via-blue-500 to-indigo-600 text-white flex items-center justify-center shadow-md shadow-sky-200/70 dark:shadow-none mb-2 group-hover:scale-105 group-hover:-rotate-3 transition">
+                                <i class="fa-solid fa-graduation-cap text-lg md:text-xl"></i>
                             </div>
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_coach">Sales Coach Task</span>
                         </button>
 
-                        <!-- 5. Akun StreamzAI -->
-                        <button onclick="switchTab('streamz')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-burgundy-50 dark:hover:bg-burgundy-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
-                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-purple-600 via-burgundy-600 to-rose-500 text-white flex items-center justify-center shadow-md shadow-burgundy-200/70 dark:shadow-none mb-2 group-hover:scale-105 transition">
-                                <i class="fa-solid fa-user-gear text-lg md:text-xl"></i>
+                        <!-- 5. Akun StreamzAI - Fuchsia/Pink -->
+                        <button onclick="switchTab('streamz')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-fuchsia-50 dark:hover:bg-fuchsia-950/30 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-fuchsia-500 via-pink-500 to-rose-600 text-white flex items-center justify-center shadow-md shadow-fuchsia-200/70 dark:shadow-none mb-2 group-hover:scale-105 group-hover:rotate-3 transition">
+                                <i class="fa-solid fa-robot text-lg md:text-xl"></i>
                             </div>
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_streamz">Akun StreamzAI</span>
                         </button>
 
-                        <!-- 6. OPS -->
-                        <button onclick="switchTab('ops')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-burgundy-50 dark:hover:bg-burgundy-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
-                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-burgundy-500 via-rose-500 to-pink-500 text-white flex items-center justify-center shadow-md shadow-burgundy-200/70 dark:shadow-none mb-2 group-hover:scale-105 transition">
-                                <i class="fa-solid fa-chart-line text-lg md:text-xl"></i>
+                        <!-- 6. OPS - Lime/Green -->
+                        <button onclick="switchTab('ops')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-lime-50 dark:hover:bg-lime-950/30 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-lime-500 via-green-500 to-emerald-600 text-white flex items-center justify-center shadow-md shadow-lime-200/70 dark:shadow-none mb-2 group-hover:scale-105 group-hover:-rotate-3 transition">
+                                <i class="fa-solid fa-calendar-check text-lg md:text-xl"></i>
                             </div>
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_ops">OPS</span>
                         </button>
 
-                        <!-- 7. SA Assessment -->
-                        <button onclick="switchTab('sa-assessment')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-burgundy-50 dark:hover:bg-burgundy-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
-                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-pink-500 via-burgundy-600 to-burgundy-800 text-white flex items-center justify-center shadow-md shadow-burgundy-200/70 dark:shadow-none mb-2 group-hover:scale-105 transition">
-                                <i class="fa-solid fa-clipboard-check text-lg md:text-xl"></i>
+                        <!-- 7. SA Assessment - Rose/Crimson -->
+                        <button onclick="switchTab('sa-assessment')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-rose-50 dark:hover:bg-rose-950/30 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-rose-500 via-red-500 to-burgundy-700 text-white flex items-center justify-center shadow-md shadow-rose-200/70 dark:shadow-none mb-2 group-hover:scale-105 group-hover:rotate-3 transition">
+                                <i class="fa-solid fa-award text-lg md:text-xl"></i>
                             </div>
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_sa_assessment">SA Assessment</span>
                         </button>
 
-                        <!-- 8. Pemadanan -->
-                        <button onclick="switchTab('pemadanan')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-burgundy-50 dark:hover:bg-burgundy-900/20 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
-                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-red-500 via-burgundy-600 to-burgundy-900 text-white flex items-center justify-center shadow-md shadow-burgundy-200/70 dark:shadow-none mb-2 group-hover:scale-105 transition">
-                                <i class="fa-solid fa-link text-lg md:text-xl"></i>
+                        <!-- 8. Pemadanan - Cyan/Teal -->
+                        <button onclick="switchTab('pemadanan')" class="group flex flex-col items-center p-3 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 hover:bg-cyan-50 dark:hover:bg-cyan-950/30 border border-slate-200/80 dark:border-slate-700/60 transition active:scale-95 text-center shadow-sm">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-cyan-400 via-teal-500 to-blue-600 text-white flex items-center justify-center shadow-md shadow-cyan-200/70 dark:shadow-none mb-2 group-hover:scale-105 group-hover:-rotate-3 transition">
+                                <i class="fa-solid fa-shuffle text-lg md:text-xl"></i>
                             </div>
                             <span class="text-[11px] md:text-xs font-medium text-slate-700 dark:text-slate-200 leading-tight line-clamp-2" data-i18n="nav_pemadanan">Pemadanan</span>
                         </button>
@@ -172,8 +172,8 @@
             <div id="tab-ems" class="tab-content space-y-6 hidden">
                 <div class="max-w-2xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-5">
                     <div class="flex items-center space-x-3">
-                        <div class="p-3 bg-burgundy-50 dark:bg-burgundy-900/30 text-burgundy-600 dark:text-burgundy-400 rounded-xl border border-burgundy-200/60 dark:border-burgundy-800/40">
-                            <i class="fa-solid fa-bolt text-xl"></i>
+                        <div class="p-3 bg-gradient-to-br from-emerald-400 to-teal-600 text-white rounded-xl shadow-sm">
+                            <i class="fa-solid fa-cubes text-xl"></i>
                         </div>
                         <div>
                             <h3 class="font-bold text-base" data-i18n="card_ems_title">Ecosystem Mastery (EMS)</h3>
@@ -181,7 +181,7 @@
                         </div>
                     </div>
 
-                    <a href="https://ztevejob.github.io/ems/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-burgundy-700 via-burgundy-600 to-rose-500 hover:from-burgundy-800 hover:to-rose-600 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                    <a href="https://ztevejob.github.io/ems/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
                         <span data-i18n="btn_submit_ems">Buka Portal EMS</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
@@ -260,7 +260,7 @@
                         </div>
                     </div>
 
-                    <a href="https://ztevejob.github.io/ems/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-burgundy-700 via-burgundy-600 to-rose-500 hover:from-burgundy-800 hover:to-rose-600 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                    <a href="https://ztevejob.github.io/ems/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
                         <span data-i18n="btn_submit_ems">Buka Portal EMS</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
@@ -271,8 +271,8 @@
             <div id="tab-lob" class="tab-content space-y-6 hidden">
                 <div class="max-w-xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-4">
                     <div class="flex items-center space-x-3">
-                        <div class="p-3 bg-burgundy-50 dark:bg-burgundy-900/30 text-burgundy-600 dark:text-burgundy-400 rounded-xl border border-burgundy-200/60 dark:border-burgundy-800/40">
-                            <i class="fa-solid fa-trophy text-xl"></i>
+                        <div class="p-3 bg-gradient-to-br from-amber-400 to-orange-500 text-white rounded-xl shadow-sm">
+                            <i class="fa-solid fa-crown text-xl"></i>
                         </div>
                         <div>
                             <h3 class="font-bold text-base" data-i18n="card_lob_title">LOB Champion Portal</h3>
@@ -286,7 +286,7 @@
                         </p>
                     </div>
 
-                    <a href="https://ztevejob.github.io/LOB-Champion/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-burgundy-700 via-rose-600 to-pink-500 hover:from-burgundy-800 hover:to-pink-600 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                    <a href="https://ztevejob.github.io/LOB-Champion/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-600 hover:to-orange-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
                         <span data-i18n="btn_submit_lob">Buka Portal LOB Champion</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
@@ -298,15 +298,15 @@
                 <div class="max-w-xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-4">
                     <div class="flex items-center justify-between">
                         <div class="flex items-center space-x-3">
-                            <div class="p-3 bg-burgundy-50 dark:bg-burgundy-900/30 text-burgundy-600 dark:text-burgundy-400 rounded-xl border border-burgundy-200/60 dark:border-burgundy-800/40">
-                                <i class="fa-solid fa-mobile-screen-button text-xl"></i>
+                            <div class="p-3 bg-gradient-to-br from-violet-500 to-indigo-600 text-white rounded-xl shadow-sm">
+                                <i class="fa-solid fa-tablet-screen-button text-xl"></i>
                             </div>
                             <div>
                                 <h3 class="font-bold text-base" data-i18n="card_demounit_title">Demo Unit Weekly Audit</h3>
                                 <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="card_demounit_sub">Weekly Display Status & Readiness Check (Every Friday)</p>
                             </div>
                         </div>
-                        <span class="bg-burgundy-100 dark:bg-burgundy-900/50 text-burgundy-700 dark:text-burgundy-300 text-[11px] font-bold px-2.5 py-1 rounded-lg border border-burgundy-200 dark:border-burgundy-800" data-i18n="demounit_schedule_badge">
+                        <span class="bg-violet-100 dark:bg-violet-900/50 text-violet-700 dark:text-violet-300 text-[11px] font-bold px-2.5 py-1 rounded-lg border border-violet-200 dark:border-violet-800" data-i18n="demounit_schedule_badge">
                             🗓️ Setiap Jumat
                         </span>
                     </div>
@@ -315,13 +315,13 @@
                         <p data-i18n="demounit_desc">
                             Pengecekan dan pelaporan rutin yang wajib dilakukan <strong>setiap hari Jumat</strong> untuk memantau kondisi software demo, serta kesiapan seluruh perangkat demo di toko.
                         </p>
-                        <div class="pt-2 border-t border-slate-200 dark:border-slate-700/50 text-[11px] text-burgundy-700 dark:text-burgundy-400 font-medium flex items-center">
-                            <i class="fa-solid fa-calendar-check mr-1.5"></i>
+                        <div class="pt-2 border-t border-slate-200 dark:border-slate-700/50 text-[11px] text-violet-700 dark:text-violet-400 font-medium flex items-center">
+                            <i class="fa-solid fa-clock mr-1.5"></i>
                             <span data-i18n="demounit_note">Jadwal Submit: Wajib dilaporkan setiap hari Jumat Max jam 15.00.</span>
                         </div>
                     </div>
 
-                    <a href="https://ztevejob.github.io/demounit/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-burgundy-800 via-burgundy-600 to-fuchsia-600 hover:from-burgundy-900 hover:to-fuchsia-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                    <a href="https://ztevejob.github.io/demounit/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-violet-500 to-indigo-600 hover:from-violet-600 hover:to-indigo-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
                         <span data-i18n="btn_submit_demounit">Submit Status Demo Unit (Jumat)</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
@@ -332,8 +332,8 @@
             <div id="tab-coach" class="tab-content space-y-6 hidden">
                 <div class="max-w-xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-4">
                     <div class="flex items-center space-x-3">
-                        <div class="p-3 bg-burgundy-50 dark:bg-burgundy-900/30 text-burgundy-600 dark:text-burgundy-400 rounded-xl border border-burgundy-200/60 dark:border-burgundy-800/40">
-                            <i class="fa-solid fa-file-shield text-xl"></i>
+                        <div class="p-3 bg-gradient-to-br from-sky-400 to-blue-600 text-white rounded-xl shadow-sm">
+                            <i class="fa-solid fa-graduation-cap text-xl"></i>
                         </div>
                         <div>
                             <h3 class="font-bold text-base" data-i18n="card_coach_title">Sales Coach Monthly Task & Alur Pembuatan Akun</h3>
@@ -347,7 +347,7 @@
                         </p>
                     </div>
 
-                    <a href="https://ztevejob.github.io/Sales-Coach-Submit/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-burgundy-700 via-burgundy-600 to-rose-500 hover:from-burgundy-800 hover:to-rose-600 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                    <a href="https://ztevejob.github.io/Sales-Coach-Submit/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-600 hover:to-blue-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
                         <span data-i18n="btn_sales_coach_monitor">Monitor & Dashboard Sales Coach</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
@@ -356,7 +356,7 @@
                         <p class="font-semibold text-slate-700 dark:text-slate-200" data-i18n="coach_rule_header">Alur Pembuatan Akun Sales Coach:</p>
                         <ol class="list-decimal pl-4 space-y-2">
                             <li data-i18n="coach_rule_1">Staff tersebut sudah mengikuti Training New Staff 12 Hari.</li>
-                            <li data-i18n="coach_rule_2">Buatkan email <code class="bg-slate-200 dark:bg-slate-800 px-1 py-0.5 rounded text-burgundy-700 dark:text-burgundy-400">digimap@gmail</code>.</li>
+                            <li data-i18n="coach_rule_2">Buatkan email <code class="bg-slate-200 dark:bg-slate-800 px-1 py-0.5 rounded text-blue-600 dark:text-sky-400">digimap@gmail</code>.</li>
                             <li data-i18n="coach_rule_3">Link pendaftaran silahkan berkoordinasi dengan Store Trainer atau SPV.</li>
                             <li data-i18n="coach_rule_4">Batas pembuatan akun Sales Coach adalah tanggal 1-10 pada setiap bulannya.</li>
                         </ol>
@@ -364,8 +364,8 @@
 
                     <div class="pt-4 border-t border-slate-200 dark:border-slate-700/60 space-y-3">
                         <div class="flex items-center space-x-3">
-                            <div class="p-2.5 bg-red-50 dark:bg-red-900/30 text-red-600 dark:text-red-400 rounded-xl">
-                                <i class="fa-solid fa-user-minus text-base"></i>
+                            <div class="p-2.5 bg-gradient-to-br from-rose-500 to-red-600 text-white rounded-xl shadow-sm">
+                                <i class="fa-solid fa-user-xmark text-base"></i>
                             </div>
                             <div>
                                 <h4 class="font-bold text-sm" data-i18n="card_coach_delete_title">Permohonan Penghapusan Akun Sales Coach</h4>
@@ -377,7 +377,7 @@
                             Gunakan tautan spreadsheet resmi di bawah ini untuk mengajukan permohonan penghapusan akun Sales Coach bagi staf atau store Anda.
                         </p>
 
-                        <a href="https://docs.google.com/spreadsheets/d/1WhYyHN8gu6QFtoeGVzDpgGQfuv3B74Bc894oFCwrJ_8/edit?gid=367708216#gid=367708216" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-red-700 to-rose-600 hover:from-red-800 hover:to-rose-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                        <a href="https://docs.google.com/spreadsheets/d/1WhYyHN8gu6QFtoeGVzDpgGQfuv3B74Bc894oFCwrJ_8/edit?gid=367708216#gid=367708216" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-rose-600 to-red-700 hover:from-rose-700 hover:to-red-800 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
                             <span data-i18n="btn_submit_coach_delete">Buka Spreadsheet Penghapusan Akun Coach</span>
                             <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                         </a>
@@ -389,8 +389,8 @@
             <div id="tab-streamz" class="tab-content space-y-6 hidden">
                 <div class="max-w-xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-4">
                     <div class="flex items-center space-x-3">
-                        <div class="p-3 bg-burgundy-50 dark:bg-burgundy-900/30 text-burgundy-600 dark:text-burgundy-400 rounded-xl border border-burgundy-200/60 dark:border-burgundy-800/40">
-                            <i class="fa-solid fa-user-gear text-xl"></i>
+                        <div class="p-3 bg-gradient-to-br from-fuchsia-500 to-pink-600 text-white rounded-xl shadow-sm">
+                            <i class="fa-solid fa-robot text-xl"></i>
                         </div>
                         <div>
                             <h3 class="font-bold text-base" data-i18n="card_streamz_title">Alur Pembuatan Akun Streamz AI</h3>
@@ -411,7 +411,7 @@
                         </div>
                     </div>
 
-                    <a href="https://docs.google.com/spreadsheets/d/1hFXS71Yiyn1thIWAwfc2zzbfwWvG1rwD2Vfg6qsiNxU/edit?gid=1575022625#gid=1575022625" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-purple-700 via-burgundy-600 to-rose-500 hover:from-purple-800 hover:to-rose-600 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                    <a href="https://docs.google.com/spreadsheets/d/1hFXS71Yiyn1thIWAwfc2zzbfwWvG1rwD2Vfg6qsiNxU/edit?gid=1575022625#gid=1575022625" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-fuchsia-500 to-pink-600 hover:from-fuchsia-600 hover:to-pink-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
                         <span data-i18n="btn_streamz_access">Akses Data Akun StreamzAI (All Store)</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
@@ -422,8 +422,8 @@
             <div id="tab-ops" class="tab-content space-y-6 hidden">
                 <div class="max-w-2xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-5">
                     <div class="flex items-center space-x-3">
-                        <div class="p-3 bg-burgundy-50 dark:bg-burgundy-900/30 text-burgundy-600 dark:text-burgundy-400 rounded-xl border border-burgundy-200/60 dark:border-burgundy-800/40">
-                            <i class="fa-solid fa-chart-line text-xl"></i>
+                        <div class="p-3 bg-gradient-to-br from-lime-500 to-emerald-600 text-white rounded-xl shadow-sm">
+                            <i class="fa-solid fa-calendar-check text-xl"></i>
                         </div>
                         <div>
                             <h3 class="font-bold text-base" data-i18n="card_ops_title">OPS Portal & Ketentuan</h3>
@@ -431,7 +431,7 @@
                         </div>
                     </div>
 
-                    <a href="https://ztevejob.github.io/ops/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-burgundy-800 via-burgundy-600 to-rose-500 hover:from-burgundy-900 hover:to-rose-600 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                    <a href="https://ztevejob.github.io/ops/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-lime-500 to-emerald-600 hover:from-lime-600 hover:to-emerald-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
                         <span data-i18n="btn_ops_access">Buka Portal OPS</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
@@ -469,7 +469,7 @@
                         </div>
                     </div>
 
-                    <a href="https://ztevejob.github.io/ops/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-burgundy-800 via-burgundy-600 to-rose-500 hover:from-burgundy-900 hover:to-rose-600 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                    <a href="https://ztevejob.github.io/ops/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-lime-500 to-emerald-600 hover:from-lime-600 hover:to-emerald-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
                         <span data-i18n="btn_ops_access">Buka Portal OPS</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
@@ -480,8 +480,8 @@
             <div id="tab-sa-assessment" class="tab-content space-y-6 hidden">
                 <div class="max-w-xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-4">
                     <div class="flex items-center space-x-3">
-                        <div class="p-3 bg-burgundy-50 dark:bg-burgundy-900/30 text-burgundy-600 dark:text-burgundy-400 rounded-xl border border-burgundy-200/60 dark:border-burgundy-800/40">
-                            <i class="fa-solid fa-clipboard-check text-xl"></i>
+                        <div class="p-3 bg-gradient-to-br from-rose-500 to-burgundy-700 text-white rounded-xl shadow-sm">
+                            <i class="fa-solid fa-award text-xl"></i>
                         </div>
                         <div>
                             <h3 class="font-bold text-base" data-i18n="card_sa_title">SA Assessment Portal</h3>
@@ -495,7 +495,7 @@
                         </p>
                     </div>
 
-                    <a href="https://ztevejob.github.io/SA-Assesment/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-pink-600 via-burgundy-600 to-burgundy-800 hover:from-pink-700 hover:to-burgundy-900 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                    <a href="https://ztevejob.github.io/SA-Assesment/" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-rose-500 to-burgundy-700 hover:from-rose-600 hover:to-burgundy-800 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
                         <span data-i18n="btn_submit_sa">Buka Portal SA Assessment</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
@@ -506,8 +506,8 @@
             <div id="tab-pemadanan" class="tab-content space-y-6 hidden">
                 <div class="max-w-xl mx-auto bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-4">
                     <div class="flex items-center space-x-3">
-                        <div class="p-3 bg-burgundy-50 dark:bg-burgundy-900/30 text-burgundy-600 dark:text-burgundy-400 rounded-xl border border-burgundy-200/60 dark:border-burgundy-800/40">
-                            <i class="fa-solid fa-link text-xl"></i>
+                        <div class="p-3 bg-gradient-to-br from-cyan-400 to-blue-600 text-white rounded-xl shadow-sm">
+                            <i class="fa-solid fa-shuffle text-xl"></i>
                         </div>
                         <div>
                             <h3 class="font-bold text-base" data-i18n="card_pemadanan_title">Data Pemadanan</h3>
@@ -521,7 +521,7 @@
                         </p>
                     </div>
 
-                    <a href="https://mapcoid-my.sharepoint.com/:x:/g/personal/novi_riyanto_map_co_id/IQBcAJVachwzSry8CfM1QbRfAaPzacAU5zwBiU4fzTXimQw" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-red-600 via-burgundy-600 to-burgundy-800 hover:from-red-700 hover:to-burgundy-900 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
+                    <a href="https://mapcoid-my.sharepoint.com/:x:/g/personal/novi_riyanto_map_co_id/IQBcAJVachwzSry8CfM1QbRfAaPzacAU5zwBiU4fzTXimQw" target="_blank" class="w-full py-3 px-4 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-medium text-sm rounded-xl text-center transition flex items-center justify-center space-x-2 shadow-sm">
                         <span data-i18n="btn_submit_pemadanan">Buka Spreadsheet Pemadanan</span>
                         <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
